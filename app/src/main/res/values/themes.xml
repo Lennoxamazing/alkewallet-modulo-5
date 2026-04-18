@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.ProyectoMVC_G2" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Fondo de la barra -->
+        <item name="colorPrimary">#4E05E2</item>
+
+        <!-- Color de la barra (status bar opcional) -->
+        <item name="colorPrimaryDark">#4E05E2</item>
+
+        <!-- Color del texto del título -->
+        <item name="titleTextColor">#FFFFFF</item>
+
+
+    </style>
+</resources>
